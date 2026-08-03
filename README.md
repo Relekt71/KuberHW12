@@ -1,4 +1,4 @@
-# Домашнее задание 3.5: Service Discovery в Kubernetes
+<img width="549" height="56" alt="image" src="https://github.com/user-attachments/assets/1aa821dc-241c-4a93-9f53-8329baced34a" /># Домашнее задание 3.5: Service Discovery в Kubernetes
 
 
 ## Исходный манифест task.yaml:
@@ -259,6 +259,9 @@
 
 <img width="630" height="41" alt="image" src="https://github.com/user-attachments/assets/bba2192b-a721-4092-9b39-c3af7a8cd126" />
 
+<img width="881" height="209" alt="image" src="https://github.com/user-attachments/assets/3f75e8b0-00bb-4d46-ab02-fc2815568c8e" />
+
+
 ## Шаг 8. Проверка статуса подов после исправления
 
 Проверяем состояние подов после применения исправлений.
@@ -281,7 +284,7 @@
 
 Скриншот 7: Поды в статусе Running
 
-<img width="871" height="212" alt="image" src="https://github.com/user-attachments/assets/9f170723-a9e2-4761-aff8-775aad6b33f9" />
+<img width="534" height="93" alt="image" src="https://github.com/user-attachments/assets/c5d504ba-ec4b-4dfb-9f6a-b136a9827213" />
 
 ## Шаг 9. Проверка сервиса
 
@@ -296,7 +299,7 @@
 
 Скриншот 8: Сервис auth-db
 
-<img width="534" height="93" alt="image" src="https://github.com/user-attachments/assets/c5d504ba-ec4b-4dfb-9f6a-b136a9827213" />
+<img width="549" height="56" alt="image" src="https://github.com/user-attachments/assets/a5d45474-d86d-4f50-8b9e-d81429692df8" />
 
 ## Шаг 10. Проверка логов web-consumer
 
@@ -338,9 +341,7 @@
 
 Скриншот 9: Логи с ответом nginx
 
-<img width="549" height="56" alt="image" src="https://github.com/user-attachments/assets/62c6e326-1ae5-49e9-a2ad-648b8d1280ca" />
-
-<img width="664" height="382" alt="image" src="https://github.com/user-attachments/assets/e4a1520a-f52d-4216-9659-2bcefe4beeae" />
+<img width="664" height="382" alt="image" src="https://github.com/user-attachments/assets/cba1a76d-4814-4ec9-a77c-52b582cee6b4" />
 
 ## Шаг 11. Проверка логов auth-db
 
@@ -364,7 +365,7 @@
 
 Скриншот 10: Логи auth-db с записями о запросах
 
-<img width="797" height="258" alt="image" src="https://github.com/user-attachments/assets/0e880e66-7bab-406f-b7fc-3e8c7dea3055" />
+<img width="797" height="258" alt="image" src="https://github.com/user-attachments/assets/b66a4b52-b7c4-44a9-941e-426e71d7715c" />
 
 ## Обнаруженные ошибки и их исправление
 
