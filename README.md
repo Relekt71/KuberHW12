@@ -76,7 +76,7 @@
 
 Скриншот 1: Ошибка отсутствия пространств имен
 
-https://images/step1-error-namespaces.png
+<img width="739" height="73" alt="image" src="https://github.com/user-attachments/assets/db2e9fb7-0ffc-48f1-985b-f070e55bafc2" />
 
 ## Шаг 2. Создание пространств имен
 
@@ -92,7 +92,7 @@ https://images/step1-error-namespaces.png
 
 Скриншот 2: Создание пространств имен
 
-https://images/step2-create-namespaces.png
+<img width="493" height="74" alt="image" src="https://github.com/user-attachments/assets/aebe5b8c-5968-429f-84a5-01c0317b3485" />
 
 ## Шаг 3. Повторное применение манифеста
 
@@ -108,7 +108,7 @@ https://images/step2-create-namespaces.png
 
 Скриншот 3: Повторное применение манифеста
 
-https://images/step3-apply-again.png
+<img width="493" height="74" alt="image" src="https://github.com/user-attachments/assets/5330824e-7c5c-44e5-9dcb-372021a116b4" />
 
 ## Шаг 4. Проверка статуса подов
 
@@ -131,7 +131,7 @@ https://images/step3-apply-again.png
 
 Скриншот 4: Ошибка ImagePullBackOff
 
-https://images/step4-err-imagepull.png
+<img width="618" height="126" alt="image" src="https://github.com/user-attachments/assets/2ae7a9bf-2eaa-4d5c-984d-d4cc79d91d79" />
 
 ## Шаг 5. Диагностика ошибки загрузки образа
 
@@ -157,7 +157,8 @@ https://images/step4-err-imagepull.png
 
 Скриншот 5: Описание ошибки пода
 
-https://images/step5-describe-error.png
+<img width="876" height="332" alt="image" src="https://github.com/user-attachments/assets/b0d53ca0-7bfa-450c-b8ce-8b7a86860a86" />
+
 ## Шаг 6. Создание исправленного манифеста
 
 На основе выявленных проблем создаем исправленный манифест task-fixed.yaml:
@@ -256,7 +257,7 @@ https://images/step5-describe-error.png
 
 Скриншот 6: Применение исправленного манифеста
 
-https://images/step6-apply-fixed.png
+<img width="630" height="41" alt="image" src="https://github.com/user-attachments/assets/bba2192b-a721-4092-9b39-c3af7a8cd126" />
 
 ## Шаг 8. Проверка статуса подов после исправления
 
@@ -280,7 +281,7 @@ https://images/step6-apply-fixed.png
 
 Скриншот 7: Поды в статусе Running
 
-https://images/step7-pods-running.png
+<img width="871" height="212" alt="image" src="https://github.com/user-attachments/assets/9f170723-a9e2-4761-aff8-775aad6b33f9" />
 
 ## Шаг 9. Проверка сервиса
 
@@ -295,7 +296,7 @@ https://images/step7-pods-running.png
 
 Скриншот 8: Сервис auth-db
 
-https://images/step8-service.png
+<img width="534" height="93" alt="image" src="https://github.com/user-attachments/assets/c5d504ba-ec4b-4dfb-9f6a-b136a9827213" />
 
 ## Шаг 10. Проверка логов web-consumer
 
@@ -337,7 +338,9 @@ https://images/step8-service.png
 
 Скриншот 9: Логи с ответом nginx
 
-https://images/step9-logs-web.png
+<img width="549" height="56" alt="image" src="https://github.com/user-attachments/assets/62c6e326-1ae5-49e9-a2ad-648b8d1280ca" />
+
+<img width="664" height="382" alt="image" src="https://github.com/user-attachments/assets/e4a1520a-f52d-4216-9659-2bcefe4beeae" />
 
 ## Шаг 11. Проверка логов auth-db
 
@@ -361,7 +364,7 @@ https://images/step9-logs-web.png
 
 Скриншот 10: Логи auth-db с записями о запросах
 
-https://images/step10-logs-authdb.png
+<img width="797" height="258" alt="image" src="https://github.com/user-attachments/assets/0e880e66-7bab-406f-b7fc-3e8c7dea3055" />
 
 ## Обнаруженные ошибки и их исправление
 
