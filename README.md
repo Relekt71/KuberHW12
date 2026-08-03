@@ -1,4 +1,4 @@
-<img width="549" height="56" alt="image" src="https://github.com/user-attachments/assets/1aa821dc-241c-4a93-9f53-8329baced34a" /># Домашнее задание 3.5: Service Discovery в Kubernetes
+# Домашнее задание 3.5: Service Discovery в Kubernetes
 
 
 ## Исходный манифест task.yaml:
